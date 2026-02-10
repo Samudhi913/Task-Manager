@@ -1,3 +1,5 @@
+Task Manager
+
 Task Manager is a simple to-do list app that was created so that a user can keep track of their daily tasks. The web app was created using HTML,CSS and JavaScript with a clean minimalistic design.
 
 Features:
