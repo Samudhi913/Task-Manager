@@ -41,7 +41,7 @@ Task-Manager/
 # How to Run Locally
 1. Clone the repository
 ```bash
-git clone https://github.com/YOUR_USERNAME/Task-Manager.git
+git clone https://github.com/Samudhi913/Task-Manager.git
 ```
 2. Open `index.html` in your browser.
 No dependencies or build tools required.
